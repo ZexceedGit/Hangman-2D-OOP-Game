@@ -26,19 +26,34 @@ Built with a Java-powered backend and a browser-based frontend, the project comb
 
 ---
 
+
 ## 📸 Screenshots
 
 | Group Studio Name | Game Presentation |
 |:---:|:---:|
-| <img src="https://github.com/user-attachments/assets/e2887bd8-748f-4d19-a22d-8c3ea3f9dafe" width="400" alt="Main Menu"> | <img src="https://github.com/user-attachments/assets/1c3a36fc-1eff-4e3d-b682-fdd416442e24" width="400" alt="Gameplay"> |
+| <img src="https://github.com/user-attachments/assets/e2887bd8-748f-4d19-a22d-8c3ea3f9dafe" width="400" alt="Group Studio Name"> | <img src="https://github.com/user-attachments/assets/1c3a36fc-1eff-4e3d-b682-fdd416442e24" width="400" alt="Game Presentation"> |
 
 | Main Menu | Gameplay Example |
 |:---:|:---:|
-| <img src="https://github.com/user-attachments/assets/e69cd479-3869-492d-bc1d-fe0f885a5ea3" width="400" alt="Additional Gameplay"> | <img src="https://github.com/user-attachments/assets/aa184ec8-c9ed-4dec-8a43-d25b2d8e7b63" width="400" alt="Gameplay Example"> |
+| <img src="https://github.com/user-attachments/assets/e69cd479-3869-492d-bc1d-fe0f885a5ea3" width="400" alt="Main Menu"> | <img src="https://github.com/user-attachments/assets/aa184ec8-c9ed-4dec-8a43-d25b2d8e7b63" width="400" alt="Gameplay Example"> |
 
 | Boss Fight | Victory |
 |:---:|:---:|
-| <!-- Add Boss Fight screenshot URL here --> | <!-- Add Victory screenshot URL here --> |
+| <img src="https://github.com/user-attachments/assets/0c33a4c8-4691-494b-a3bc-dd7e7d353cd3" width="400" alt="Boss Fight"> | <img src="https://github.com/user-attachments/assets/98988891-e74f-4111-b5f6-af4d37533fd9" width="400" alt="Victory Screen"> |
+
+<table>
+  <tr>
+    <th colspan="2">Credit Scene</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github.com/user-attachments/assets/d513aa5f-5820-4bdc-bf62-03ec71505da6" width="800" alt="Credit Scene">
+    </td>
+  </tr>
+</table>
+
+---
+
 
 ---
 
