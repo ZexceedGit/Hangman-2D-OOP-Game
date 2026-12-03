@@ -18,7 +18,7 @@
 
 ## 🎮 About
 
-**Hank's Last Stand** is a 2D adventure game that puts a twist on the classic Hangman experience.
+**Hank's Adventures** is a 2D adventure game that puts a twist on the classic Hangman experience.
 
 Explore a town filled with characters, take on their quests, and solve word puzzles to help them. Collect items, unlock new quests, and work your way toward the final encounter with the Hangman King.
 
@@ -31,7 +31,8 @@ Built with a Java-powered backend and a browser-based frontend, the project comb
 | Main Menu | Gameplay |
 |:---:|:---:|
 | <img width="400" alt="Screenshot 2026-12-03 231024" src="https://github.com/user-attachments/assets/e2887bd8-748f-4d19-a22d-8c3ea3f9dafe" />
- | <img src="https://github.com/user-attachments/assets/5c6517a9-0dc5-4193-b43b-5f60ce9eb099" width="400" alt="Gameplay"> |
+ |<img width="959" height="539" alt="Screenshot 2026-12-03 231033" src="https://github.com/user-attachments/assets/1c3a36fc-1eff-4e3d-b682-fdd416442e24" />
+ |
 
 | Boss Fight | Victory |
 |:---:|:---:|
