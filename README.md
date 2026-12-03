@@ -30,11 +30,13 @@ Built with a Java-powered backend and a browser-based frontend, the project comb
 
 | Main Menu | Gameplay |
 |:---:|:---:|
-| <img src="https://github.com/user-attachments/assets/a1b0ba74-8ab6-41c4-8db3-1185f21c2a20" width="400" alt="Main Menu"> | <img src="https://github.com/user-attachments/assets/5c6517a9-0dc5-4193-b43b-5f60ce9eb099" width="400" alt="Gameplay"> |
+| <img width="400" alt="Screenshot 2026-12-03 231024" src="https://github.com/user-attachments/assets/e2887bd8-748f-4d19-a22d-8c3ea3f9dafe" />
+ | <img src="https://github.com/user-attachments/assets/5c6517a9-0dc5-4193-b43b-5f60ce9eb099" width="400" alt="Gameplay"> |
 
 | Boss Fight | Victory |
 |:---:|:---:|
-| <!-- Add Boss Fight screenshot URL here --> | <!-- Add Victory screenshot URL here --> |
+| ![Uploading Screenshot 2026-12-03 231024.png…]()
+ | <!-- Add Victory screenshot URL here --> |
 
 ---
 
