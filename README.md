@@ -18,7 +18,7 @@
 
 ## 🎮 About
 
-**Hank's Adventures** is a 2D adventure game that puts a twist on the classic Hangman experience.
+**Hank's Last Stand** is a 2D adventure game that puts a twist on the classic Hangman experience.
 
 Explore a town filled with characters, take on their quests, and solve word puzzles to help them. Collect items, unlock new quests, and work your way toward the final encounter with the Hangman King.
 
@@ -30,14 +30,15 @@ Built with a Java-powered backend and a browser-based frontend, the project comb
 
 | Main Menu | Gameplay |
 |:---:|:---:|
-| <img width="400" alt="Screenshot 2026-12-03 231024" src="https://github.com/user-attachments/assets/e2887bd8-748f-4d19-a22d-8c3ea3f9dafe" />
- |<img width="959" height="539" alt="Screenshot 2026-12-03 231033" src="https://github.com/user-attachments/assets/1c3a36fc-1eff-4e3d-b682-fdd416442e24" />
- |
+| <img src="https://github.com/user-attachments/assets/e2887bd8-748f-4d19-a22d-8c3ea3f9dafe" width="400" alt="Main Menu"> | <img src="https://github.com/user-attachments/assets/1c3a36fc-1eff-4e3d-b682-fdd416442e24" width="400" alt="Gameplay"> |
+
+| Additional Gameplay | Gameplay Example |
+|:---:|:---:|
+| <img src="https://github.com/user-attachments/assets/e69cd479-3869-492d-bc1d-fe0f885a5ea3" width="400" alt="Additional Gameplay"> | <img src="https://github.com/user-attachments/assets/aa184ec8-c9ed-4dec-8a43-d25b2d8e7b63" width="400" alt="Gameplay Example"> |
 
 | Boss Fight | Victory |
 |:---:|:---:|
-| ![Uploading Screenshot 2026-12-03 231024.png…]()
- | <!-- Add Victory screenshot URL here --> |
+| <!-- Add Boss Fight screenshot URL here --> | <!-- Add Victory screenshot URL here --> |
 
 ---
 
