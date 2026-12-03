@@ -28,11 +28,11 @@ Built with a Java-powered backend and a browser-based frontend, the project comb
 
 ## 📸 Screenshots
 
-| Main Menu | Gameplay |
+| Group Studio Name | Game Presentation |
 |:---:|:---:|
 | <img src="https://github.com/user-attachments/assets/e2887bd8-748f-4d19-a22d-8c3ea3f9dafe" width="400" alt="Main Menu"> | <img src="https://github.com/user-attachments/assets/1c3a36fc-1eff-4e3d-b682-fdd416442e24" width="400" alt="Gameplay"> |
 
-| Additional Gameplay | Gameplay Example |
+| Main Menu | Gameplay Example |
 |:---:|:---:|
 | <img src="https://github.com/user-attachments/assets/e69cd479-3869-492d-bc1d-fe0f885a5ea3" width="400" alt="Additional Gameplay"> | <img src="https://github.com/user-attachments/assets/aa184ec8-c9ed-4dec-8a43-d25b2d8e7b63" width="400" alt="Gameplay Example"> |
 
