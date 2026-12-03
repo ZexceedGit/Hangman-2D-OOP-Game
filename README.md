@@ -1,5 +1,5 @@
 
-# HANK'S LAST STAND
+# HANK'S ADVENTURES
 ### A 2D Quest-Driven Hangman Adventure
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 ## 🎮 About
 
-**Hank's Last Stand** is a 2D adventure game that puts a twist on the classic Hangman experience.
+**Hank's Adventures** is a 2D adventure game that puts a twist on the classic Hangman experience.
 
 Explore a town filled with characters, take on their quests, and solve word puzzles to help them. Collect items, unlock new quests, and work your way toward the final encounter with the Hangman King.
 
@@ -305,7 +305,7 @@ Unless a license is added to this repository, all rights to the project's origin
 ---
 
 <p align="center">
-  <strong>HANK'S LAST STAND</strong>
+  <strong>HANK'S ADVENTURES</strong>
   <br>
-  <em>A different kind of Hangman adventure.</em>
+  <em>A different kind of Hangman game.</em>
 </p>
